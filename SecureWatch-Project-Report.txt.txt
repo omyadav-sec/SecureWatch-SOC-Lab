@@ -1,0 +1,48 @@
+# SecureWatch – Windows Endpoint Security & SOC Monitoring Lab
+
+## 1. Project Overview
+SecureWatch is a Windows endpoint security and SOC monitoring lab. The project focuses on improving Windows security settings, monitoring security events, checking network connections, and creating a firewall configuration backup.
+
+## 2. Objective
+- Understand Windows endpoint security.
+- Verify Windows Defender and Firewall status.
+- Review security events using Event Viewer.
+- Monitor active network connections.
+- Create and verify a firewall configuration backup.
+
+## 3. Lab Environment
+- Operating System: Windows 11 Pro
+- Device: HP EliteBook 840 G5
+- Processor: Intel Core i5-8350U
+- RAM: 8 GB (verify from System Information)
+- Storage: C: drive, NTFS
+- Environment: Physical laptop
+
+## 4. Tools Used
+- Windows Security: To check antivirus protection.
+- Windows Defender PowerShell: To verify protection settings.
+- Windows Firewall: To check firewall status.
+- Event Viewer: To review Windows security logs.
+- PowerShell: To inspect system configuration and network connections.
+- Netsh: To export firewall configuration backup.
+
+## 5. Security Hardening
+The following security settings were checked or configured:
+- Windows Defender real-time protection was enabled.
+- Windows Firewall was enabled for all profiles.
+- Potentially Unwanted Application (PUA) protection was changed from Audit to Enabled.
+- Remote Desktop was disabled.
+- User Account Control (UAC) was enabled.
+
+## 6. Security Validation
+- Verified antivirus and real-time protection status.
+- Verified Windows Firewall profiles.
+- Reviewed Security Event ID 4625 records.
+- Inspected established network connections.
+- Verified UAC and Remote Desktop configuration.
+
+## 7. Recovery Method
+A Windows Firewall configuration backup was exported using the netsh command. The backup file was verified using PowerShell Test-Path, which returned True.
+
+## 8. Conclusion
+This project provided practical experience with Windows endpoint security, security event monitoring, network inspection, security configuration validation, and firewall backup procedures.

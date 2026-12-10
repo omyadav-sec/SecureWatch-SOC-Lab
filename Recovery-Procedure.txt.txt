@@ -1,0 +1,25 @@
+SecureWatch – Recovery Procedure
+
+Purpose:
+To maintain a backup of Windows Firewall configuration.
+
+Backup Method:
+Windows Firewall configuration was exported using the netsh command.
+
+Backup File:
+SecureWatch-Firewall-Backup.wfw
+
+Backup Location:
+Desktop
+
+Verification:
+Test-Path command returned True.
+
+Restore Method:
+1. Open PowerShell as Administrator.
+2. Run the following command:
+
+netsh advfirewall import "$env:USERPROFILE\Desktop\SecureWatch-Firewall-Backup.wfw"
+
+Note:
+Restore only the trusted backup created for this project.
